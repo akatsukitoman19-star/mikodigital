@@ -1,0 +1,8 @@
+{
+  "name": "Miko Digital",
+  "description": "Miko Digital — Creative freelance web development agency turning ideas into modern digital experiences.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

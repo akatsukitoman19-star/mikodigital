@@ -1,0 +1,80 @@
+@import "tailwindcss";
+
+:root {
+  --bg-warm-white: #FFFEFC;
+  --bg-soft-peach: #F6DDD3;
+  --bg-muted-peach: #EBC1B2;
+  --accent-terracotta: #C98773;
+  --accent-terracotta-deep: #B5735F;
+  --bg-light-beige: #F4EEE8;
+  --text-charcoal: #35312F;
+  --text-muted-grey: #6E6661;
+  --text-subtle-grey: #89817C;
+  --border-hairline: #EAE1D9;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  overflow-x: clip;
+  background-color: var(--bg-warm-white);
+  color: var(--text-charcoal);
+  font-family: "Manrope", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  margin: 0;
+  overflow-x: clip;
+  background-color: var(--bg-warm-white);
+  color: var(--text-charcoal);
+  line-height: 1.6;
+}
+
+.font-display {
+  font-family: "Playfair Display", Georgia, serif;
+}
+
+.font-body {
+  font-family: "Manrope", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+.headline-balance {
+  text-wrap: balance;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Offset anchor targets beneath sticky navigation */
+section[id] {
+  scroll-margin-top: 5rem;
+}
+
+/* Custom accessible focus outline */
+:focus-visible {
+  outline: 2px solid var(--accent-terracotta);
+  outline-offset: 2px;
+}
+
+/* Respect reduced motion preferences */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
